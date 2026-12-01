@@ -1,0 +1,4 @@
+method,cv_accuracy_percent,weighted_precision,weighted_recall,weighted_f1,weighted_auc,balanced_accuracy,macro_f1_zero,cv_build_ms,cv_prediction_ms,final_build_ms
+NAIVEBAYES,80.000000,NaN,0.800000,NaN,0.492816,0.500000,0.444444,176.840,29.919,7.948
+RANDOMFOREST,80.000000,NaN,0.800000,NaN,0.505296,0.500000,0.444444,13369.891,295.126,1476.789
+RANDOMFOREST_SELECTED_BALANCED,62.120000,0.681086,0.621200,0.646453,0.504163,0.501875,0.494933,4080.912,311.157,445.349

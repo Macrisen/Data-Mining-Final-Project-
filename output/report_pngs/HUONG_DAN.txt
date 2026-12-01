@@ -1,0 +1,30 @@
+BỘ HÌNH CẬP NHẬT REPORT THEO KẾT QUẢ CODE ĐÃ SỬA
+
+Các hình dùng số liệu thực tế trong output/, không chỉnh số để khớp report cũ.
+Hình tiếng Anh để chèn vào report hiện có; PNG rộng 2400 px, metadata 300 DPI.
+Đây là các bảng/hình dựng từ log thực tế, không phải ảnh chụp terminal.
+
+01: mục 1.3 và 2.1 - tổng quan dữ liệu.
+02: mục 2.2.1 - missing values trước/sau bản export khảo sát.
+03: mục 2.2.2, 2.2.3, 2.4 - quy trình và hai đầu ra làm sạch.
+04: mục 2.3, 3.2, 3.4 - cấu hình ba mô hình.
+05: thay mục 3.3 chia 70/30 bằng quy trình 10-fold hiện tại.
+06: thay bảng so sánh mục 3.5 và bảng tổng hợp mục 4.1.
+07-09: thay confusion matrix mục 4.1; có thêm biến thể RF cân bằng.
+10: metric theo lớp của cả ba phương án.
+11: thời gian; không ghi là cùng cách đo execution time trong report cũ.
+12: thay mục 5.1/5.2, sửa nhầm support và confidence.
+13-14: toàn bộ 50 luật Apriori (2 hình); có thể crop từng nhóm để chèn report.
+15: thay nội dung nhận xét ở 4.2 và 6.
+
+LƯU Ý ĐỒNG BỘ PHẦN CHỮ
+- Report cũ có Naive Bayes và RF được cân bằng; bản mới có hai baseline không cân bằng và một biến thể RF cân bằng riêng.
+- Không giữ kết quả 70/30 (52.67%, 62.17%) trong phần mô tả lần chạy mới.
+- Không ghi toàn bộ dữ liệu đã được impute/chọn 11 thuộc tính trước CV.
+- Không khẳng định có chạy IQR trong pipeline mới.
+- Không ghi 10 luật / confidence 0.8: hiện tại là 50 luật / confidence 0.6.
+- 80% accuracy của baseline là do đoán toàn No, không phải hiệu quả tốt.
+- Đây là bộ hình thay thế; file PDF gốc chưa bị chỉnh sửa.
+
+Nguồn: analysis.txt, cleaning.log, comparison.csv, *_evaluation.txt, apriori.txt.
+Các file nguồn được kèm trong thư mục evidence/ để đối chiếu.

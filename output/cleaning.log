@@ -1,0 +1,68 @@
+Dec 01, 2026 3:39:48 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:48 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeSystemARPACK
+Dec 01, 2026 3:39:48 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:48 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeRefARPACK
+Loaded: /Users/macrisen/Downloads/Project_datamining/heart_disease.csv (10000 rows, 21 attributes)
+
+Before cleaning
+Rows: 10000; attributes: 21
+Age: numeric, missing=29, distinct=63, min=18.0000, max=80.0000, mean=49.2963
+Gender: nominal, missing=19, distinct=2
+Blood Pressure: numeric, missing=19, distinct=61, min=120.0000, max=180.0000, mean=149.7577
+Cholesterol Level: numeric, missing=30, distinct=151, min=150.0000, max=300.0000, mean=225.4256
+Exercise Habits: nominal, missing=25, distinct=3
+Smoking: nominal, missing=25, distinct=2
+Family Heart Disease: nominal, missing=21, distinct=2
+Diabetes: nominal, missing=30, distinct=2
+BMI: numeric, missing=22, distinct=9978, min=18.0028, max=39.9970, mean=29.0773
+High Blood Pressure: nominal, missing=26, distinct=2
+Low HDL Cholesterol: nominal, missing=25, distinct=2
+High LDL Cholesterol: nominal, missing=26, distinct=2
+Alcohol Consumption: nominal, missing=32, distinct=4
+Stress Level: nominal, missing=22, distinct=3
+Sleep Hours: numeric, missing=25, distinct=9975, min=4.0006, max=10.0000, mean=6.9913
+Sugar Consumption: nominal, missing=30, distinct=3
+Triglyceride Level: numeric, missing=26, distinct=301, min=100.0000, max=400.0000, mean=250.7344
+Fasting Blood Sugar: numeric, missing=22, distinct=81, min=80.0000, max=160.0000, mean=120.1422
+CRP Level: numeric, missing=26, distinct=9974, min=0.0036, max=14.9971, mean=7.4722
+Homocysteine Level: numeric, missing=20, distinct=9980, min=5.0002, max=19.9990, mean=12.4563
+Heart Disease Status: nominal, missing=0, distinct=2
+Target: Heart Disease Status
+No: 8000
+Yes: 2000
+
+Removed missing labels: 0; exact duplicates: 0
+
+After cleaning (descriptive export only)
+Rows: 10000; attributes: 21
+Age: numeric, missing=0, distinct=64, min=18.0000, max=80.0000, mean=49.2963
+Gender: nominal, missing=0, distinct=2
+Blood Pressure: numeric, missing=0, distinct=62, min=120.0000, max=180.0000, mean=149.7577
+Cholesterol Level: numeric, missing=0, distinct=152, min=150.0000, max=300.0000, mean=225.4256
+Exercise Habits: nominal, missing=0, distinct=3
+Smoking: nominal, missing=0, distinct=2
+Family Heart Disease: nominal, missing=0, distinct=2
+Diabetes: nominal, missing=0, distinct=2
+BMI: numeric, missing=0, distinct=9979, min=18.0028, max=39.9970, mean=29.0773
+High Blood Pressure: nominal, missing=0, distinct=2
+Low HDL Cholesterol: nominal, missing=0, distinct=2
+High LDL Cholesterol: nominal, missing=0, distinct=2
+Alcohol Consumption: nominal, missing=0, distinct=4
+Stress Level: nominal, missing=0, distinct=3
+Sleep Hours: numeric, missing=0, distinct=9976, min=4.0006, max=10.0000, mean=6.9913
+Sugar Consumption: nominal, missing=0, distinct=3
+Triglyceride Level: numeric, missing=0, distinct=302, min=100.0000, max=400.0000, mean=250.7344
+Fasting Blood Sugar: numeric, missing=0, distinct=82, min=80.0000, max=160.0000, mean=120.1422
+CRP Level: numeric, missing=0, distinct=9975, min=0.0036, max=14.9971, mean=7.4722
+Homocysteine Level: numeric, missing=0, distinct=9981, min=5.0002, max=19.9990, mean=12.4563
+Heart Disease Status: nominal, missing=0, distinct=2
+Target: Heart Disease Status
+No: 8000
+Yes: 2000
+
+Saved ARFF: /Users/macrisen/Downloads/Project_datamining/output/cleaned/After_Cleaning.arff
+For unbiased evaluation, pass the ORIGINAL input to project.Main1.

@@ -1,0 +1,111 @@
+Dec 01, 2026 3:39:48 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:48 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeSystemARPACK
+Dec 01, 2026 3:39:48 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:48 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeRefARPACK
+Loaded: /Users/macrisen/Downloads/Project_datamining/heart_disease.csv (10000 rows, 21 attributes)
+
+RUNNING APRIORI (ASSOCIATION RULE MINING)
+
+
+Association rule mining - Apriori
+
+After Discretization
+
+
+Showing first 20 instances:
+
+'\'(55.2-67.6]\'',Male,'\'(144-156]\'','\'(-inf-180]\'',High,Yes,Yes,No,'\'(22.40166-26.800484]\'',Yes,Yes,No,High,Medium,'\'(7.600214-8.800083]\'',Medium,'\'(340-inf)\'',?,'\'(11.998399-inf)\'','\'(10.999757-13.999517]\'',No
+'\'(67.6-inf)\'',Female,'\'(144-156]\'','\'(270-inf)\'',High,No,Yes,Yes,'\'(22.40166-26.800484]\'',No,Yes,No,Medium,High,'\'(7.600214-8.800083]\'',Medium,'\'(-inf-160]\'','\'(144-inf)\'','\'(8.999711-11.998399]\'','\'(16.999277-inf)\'',No
+'\'(42.8-55.2]\'',Male,'\'(-inf-132]\'','\'(210-240]\'',Low,No,No,No,'\'(26.800484-31.199307]\'',No,Yes,Yes,Low,Low,'\'(-inf-5.200475]\'',Low,'\'(340-inf)\'','\'(-inf-96]\'','\'(11.998399-inf)\'','\'(10.999757-13.999517]\'',No
+'\'(30.4-42.8]\'',Female,'\'(-inf-132]\'','\'(270-inf)\'',High,Yes,Yes,No,'\'(22.40166-26.800484]\'',Yes,No,Yes,Low,High,'\'(5.200475-6.400344]\'',High,'\'(280-340]\'','\'(-inf-96]\'','\'(11.998399-inf)\'','\'(-inf-7.999997]\'',No
+'\'(55.2-67.6]\'',Male,'\'(156-168]\'','\'(240-270]\'',Low,Yes,Yes,Yes,'\'(-inf-22.40166]\'',Yes,No,No,Low,High,'\'(6.400344-7.600214]\'',High,'\'(220-280]\'','\'(144-inf)\'','\'(8.999711-11.998399]\'','\'(7.999997-10.999757]\'',No
+'\'(-inf-30.4]\'',Male,'\'(144-156]\'','\'(240-270]\'',Low,Yes,No,No,'\'(26.800484-31.199307]\'',No,No,No,Low,Medium,'\'(5.200475-6.400344]\'',Low,'\'(-inf-160]\'','\'(-inf-96]\'','\'(3.002335-6.001023]\'','\'(7.999997-10.999757]\'',No
+'\'(67.6-inf)\'',Female,'\'(-inf-132]\'','\'(-inf-180]\'',High,Yes,Yes,Yes,'\'(-inf-22.40166]\'',No,Yes,No,Medium,Medium,'\'(8.800083-inf)\'',Medium,'\'(-inf-160]\'','\'(-inf-96]\'','\'(8.999711-11.998399]\'','\'(16.999277-inf)\'',No
+'\'(30.4-42.8]\'',Female,'\'(156-168]\'','\'(180-210]\'',Low,Yes,Yes,Yes,'\'(31.199307-35.59813]\'',No,No,No,Low,Medium,'\'(7.600214-8.800083]\'',High,'\'(220-280]\'','\'(96-112]\'','\'(3.002335-6.001023]\'','\'(16.999277-inf)\'',No
+'\'(55.2-67.6]\'',Female,'\'(132-144]\'','\'(270-inf)\'',Low,No,Yes,Yes,'\'(31.199307-35.59813]\'',Yes,?,Yes,High,Low,'\'(6.400344-7.600214]\'',High,'\'(280-340]\'','\'(96-112]\'','\'(3.002335-6.001023]\'','\'(-inf-7.999997]\'',No
+'\'(67.6-inf)\'',Male,'\'(132-144]\'','\'(240-270]\'',Low,Yes,Yes,No,'\'(26.800484-31.199307]\'',No,No,Yes,Low,Medium,'\'(-inf-5.200475]\'',High,'\'(160-220]\'','\'(-inf-96]\'','\'(8.999711-11.998399]\'','\'(-inf-7.999997]\'',No
+'\'(30.4-42.8]\'',Female,'\'(168-inf)\'','\'(180-210]\'',High,No,Yes,No,'\'(31.199307-35.59813]\'',No,Yes,No,Medium,High,'\'(8.800083-inf)\'',High,'\'(220-280]\'',?,'\'(11.998399-inf)\'','\'(10.999757-13.999517]\'',No
+'\'(30.4-42.8]\'',Female,'\'(132-144]\'','\'(270-inf)\'',High,No,Yes,Yes,'\'(31.199307-35.59813]\'',No,No,No,None,Medium,'\'(6.400344-7.600214]\'',Medium,'\'(-inf-160]\'','\'(128-144]\'','\'(6.001023-8.999711]\'','\'(16.999277-inf)\'',No
+'\'(-inf-30.4]\'',Female,'\'(132-144]\'','\'(210-240]\'',High,Yes,No,Yes,'\'(31.199307-35.59813]\'',No,No,Yes,Medium,Low,'\'(6.400344-7.600214]\'',Low,'\'(160-220]\'','\'(128-144]\'','\'(6.001023-8.999711]\'','\'(10.999757-13.999517]\'',No
+'\'(-inf-30.4]\'',Female,'\'(132-144]\'','\'(180-210]\'',High,Yes,No,No,'\'(-inf-22.40166]\'',Yes,Yes,No,Low,Low,'\'(7.600214-8.800083]\'',Low,'\'(160-220]\'','\'(96-112]\'','\'(3.002335-6.001023]\'','\'(16.999277-inf)\'',No
+'\'(30.4-42.8]\'',Female,'\'(144-156]\'','\'(180-210]\'',High,No,Yes,No,'\'(35.59813-inf)\'',Yes,No,No,Medium,Low,'\'(8.800083-inf)\'',Low,'\'(340-inf)\'','\'(112-128]\'','\'(8.999711-11.998399]\'','\'(7.999997-10.999757]\'',No
+'\'(67.6-inf)\'',Male,'\'(132-144]\'','\'(270-inf)\'',Medium,Yes,Yes,Yes,'\'(31.199307-35.59813]\'',No,No,Yes,Medium,Low,'\'(-inf-5.200475]\'',Medium,'\'(340-inf)\'','\'(144-inf)\'','\'(3.002335-6.001023]\'','\'(-inf-7.999997]\'',No
+'\'(42.8-55.2]\'',Female,'\'(168-inf)\'','\'(240-270]\'',Medium,No,Yes,No,'\'(31.199307-35.59813]\'',Yes,No,No,Medium,Medium,'\'(-inf-5.200475]\'',Medium,'\'(160-220]\'','\'(144-inf)\'','\'(11.998399-inf)\'','\'(7.999997-10.999757]\'',No
+'\'(55.2-67.6]\'',Female,'\'(132-144]\'','\'(240-270]\'',Low,No,Yes,Yes,'\'(22.40166-26.800484]\'',No,Yes,No,Medium,High,'\'(-inf-5.200475]\'',High,'\'(340-inf)\'','\'(128-144]\'','\'(-inf-3.002335]\'','\'(13.999517-16.999277]\'',No
+'\'(30.4-42.8]\'',Male,'\'(-inf-132]\'','\'(210-240]\'',Medium,Yes,Yes,No,'\'(-inf-22.40166]\'',No,Yes,Yes,High,High,'\'(7.600214-8.800083]\'',Medium,'\'(340-inf)\'','\'(96-112]\'','\'(6.001023-8.999711]\'','\'(10.999757-13.999517]\'',No
+'\'(-inf-30.4]\'',Female,'\'(132-144]\'','\'(180-210]\'',High,Yes,No,Yes,'\'(35.59813-inf)\'',Yes,No,Yes,None,High,'\'(-inf-5.200475]\'',Low,'\'(280-340]\'','\'(128-144]\'','\'(11.998399-inf)\'','\'(10.999757-13.999517]\'',No
+
+Apriori association rules
+
+Apriori
+=======
+
+Minimum support: 0.2 (2000 instances)
+Minimum metric <confidence>: 0.6
+Number of cycles performed: 16
+
+Generated sets of large itemsets:
+
+Size of set of large itemsets L(1): 50
+
+Size of set of large itemsets L(2): 109
+
+Size of set of large itemsets L(3): 33
+
+Best rules found:
+
+ 1. Gender=Male Low HDL Cholesterol=Yes 2516 ==> Heart Disease Status=No 2050    <conf:(0.81)> lift:(1.02) lev:(0) [37] conv:(1.08)
+ 2. Gender=Male High LDL Cholesterol=No 2546 ==> Heart Disease Status=No 2072    <conf:(0.81)> lift:(1.02) lev:(0) [35] conv:(1.07)
+ 3. Stress Level=Low 3320 ==> Heart Disease Status=No 2698    <conf:(0.81)> lift:(1.02) lev:(0) [41] conv:(1.07)
+ 4. Family Heart Disease=Yes High LDL Cholesterol=No 2475 ==> Heart Disease Status=No 2008    <conf:(0.81)> lift:(1.01) lev:(0) [27] conv:(1.06)
+ 5. High Blood Pressure=Yes Low HDL Cholesterol=Yes 2534 ==> Heart Disease Status=No 2050    <conf:(0.81)> lift:(1.01) lev:(0) [22] conv:(1.04)
+ 6. Alcohol Consumption=None 2554 ==> Heart Disease Status=No 2065    <conf:(0.81)> lift:(1.01) lev:(0) [21] conv:(1.04)
+ 7. Gender=Male Family Heart Disease=Yes 2485 ==> Heart Disease Status=No 2009    <conf:(0.81)> lift:(1.01) lev:(0) [20] conv:(1.04)
+ 8. Gender=Male High Blood Pressure=Yes 2547 ==> Heart Disease Status=No 2059    <conf:(0.81)> lift:(1.01) lev:(0) [21] conv:(1.04)
+ 9. High Blood Pressure=No Low HDL Cholesterol=No 2491 ==> Heart Disease Status=No 2010    <conf:(0.81)> lift:(1.01) lev:(0) [17] conv:(1.03)
+10. Family Heart Disease=Yes High Blood Pressure=Yes 2543 ==> Heart Disease Status=No 2051    <conf:(0.81)> lift:(1.01) lev:(0) [16] conv:(1.03)
+11. Gender=Male Diabetes=Yes 2489 ==> Heart Disease Status=No 2007    <conf:(0.81)> lift:(1.01) lev:(0) [15] conv:(1.03)
+12. Gender=Male 5003 ==> Heart Disease Status=No 4034    <conf:(0.81)> lift:(1.01) lev:(0) [31] conv:(1.03)
+13. Smoking=Yes High LDL Cholesterol=No 2607 ==> Heart Disease Status=No 2101    <conf:(0.81)> lift:(1.01) lev:(0) [15] conv:(1.03)
+14. Low HDL Cholesterol=No High LDL Cholesterol=No 2493 ==> Heart Disease Status=No 2009    <conf:(0.81)> lift:(1.01) lev:(0) [14] conv:(1.03)
+15. Gender=Male Diabetes=No 2496 ==> Heart Disease Status=No 2011    <conf:(0.81)> lift:(1.01) lev:(0) [14] conv:(1.03)
+16. Alcohol Consumption=Medium 2500 ==> Heart Disease Status=No 2014    <conf:(0.81)> lift:(1.01) lev:(0) [13] conv:(1.03)
+17. Sugar Consumption=Medium 3250 ==> Heart Disease Status=No 2616    <conf:(0.8)> lift:(1.01) lev:(0) [15] conv:(1.02)
+18. Family Heart Disease=No Low HDL Cholesterol=Yes 2491 ==> Heart Disease Status=No 2005    <conf:(0.8)> lift:(1.01) lev:(0) [12] conv:(1.02)
+19. Gender=Male Family Heart Disease=No 2505 ==> Heart Disease Status=No 2016    <conf:(0.8)> lift:(1.01) lev:(0) [11] conv:(1.02)
+20. Diabetes=No High LDL Cholesterol=No 2525 ==> Heart Disease Status=No 2032    <conf:(0.8)> lift:(1.01) lev:(0) [11] conv:(1.02)
+21. High LDL Cholesterol=No 5036 ==> Heart Disease Status=No 4044    <conf:(0.8)> lift:(1) lev:(0) [15] conv:(1.01)
+22. Family Heart Disease=Yes 4975 ==> Heart Disease Status=No 3995    <conf:(0.8)> lift:(1) lev:(0) [15] conv:(1.01)
+23. Gender=Male Smoking=Yes 2538 ==> Heart Disease Status=No 2038    <conf:(0.8)> lift:(1) lev:(0) [7] conv:(1.01)
+24. Exercise Habits=Low 3271 ==> Heart Disease Status=No 2626    <conf:(0.8)> lift:(1) lev:(0) [9] conv:(1.01)
+25. Smoking=Yes Diabetes=Yes 2504 ==> Heart Disease Status=No 2010    <conf:(0.8)> lift:(1) lev:(0) [6] conv:(1.01)
+26. Family Heart Disease=Yes Diabetes=No 2517 ==> Heart Disease Status=No 2020    <conf:(0.8)> lift:(1) lev:(0) [6] conv:(1.01)
+27. Sugar Consumption=Low 3390 ==> Heart Disease Status=No 2719    <conf:(0.8)> lift:(1) lev:(0) [6] conv:(1.01)
+28. Low HDL Cholesterol=Yes 5000 ==> Heart Disease Status=No 4010    <conf:(0.8)> lift:(1) lev:(0) [10] conv:(1.01)
+29. Family Heart Disease=No High Blood Pressure=No 2525 ==> Heart Disease Status=No 2025    <conf:(0.8)> lift:(1) lev:(0) [5] conv:(1.01)
+30. Smoking=Yes Family Heart Disease=No 2558 ==> Heart Disease Status=No 2051    <conf:(0.8)> lift:(1) lev:(0) [4] conv:(1.01)
+31. Stress Level=High 3271 ==> Heart Disease Status=No 2622    <conf:(0.8)> lift:(1) lev:(0) [5] conv:(1.01)
+32. Diabetes=Yes High LDL Cholesterol=No 2497 ==> Heart Disease Status=No 2001    <conf:(0.8)> lift:(1) lev:(0) [3] conv:(1)
+33. Smoking=No 4852 ==> Heart Disease Status=No 3887    <conf:(0.8)> lift:(1) lev:(0) [5] conv:(1)
+34. Diabetes=Yes 4952 ==> Heart Disease Status=No 3967    <conf:(0.8)> lift:(1) lev:(0) [5] conv:(1)
+35. High Blood Pressure=Yes High LDL Cholesterol=No 2552 ==> Heart Disease Status=No 2044    <conf:(0.8)> lift:(1) lev:(0) [2] conv:(1)
+36. High Blood Pressure=No 4952 ==> Heart Disease Status=No 3966    <conf:(0.8)> lift:(1) lev:(0) [4] conv:(1)
+37. Smoking=Yes High Blood Pressure=Yes 2613 ==> Heart Disease Status=No 2090    <conf:(0.8)> lift:(1) lev:(-0) [0] conv:(1)
+38. Exercise Habits=High 3372 ==> Heart Disease Status=No 2697    <conf:(0.8)> lift:(1) lev:(-0) [0] conv:(1)
+39. Family Heart Disease=Yes Low HDL Cholesterol=Yes 2502 ==> Heart Disease Status=No 2001    <conf:(0.8)> lift:(1) lev:(-0) [0] conv:(1)
+40. Low HDL Cholesterol=Yes High LDL Cholesterol=No 2535 ==> Heart Disease Status=No 2027    <conf:(0.8)> lift:(1) lev:(-0) [-1] conv:(1)
+41. Smoking=Yes Low HDL Cholesterol=Yes 2595 ==> Heart Disease Status=No 2074    <conf:(0.8)> lift:(1) lev:(-0) [-2] conv:(0.99)
+42. Smoking=Yes 5123 ==> Heart Disease Status=No 4094    <conf:(0.8)> lift:(1) lev:(-0) [-4] conv:(0.99)
+43. High Blood Pressure=Yes 5022 ==> Heart Disease Status=No 4013    <conf:(0.8)> lift:(1) lev:(-0) [-4] conv:(0.99)
+44. Diabetes=No 5018 ==> Heart Disease Status=No 4009    <conf:(0.8)> lift:(1) lev:(-0) [-5] conv:(0.99)
+45. Smoking=Yes Low HDL Cholesterol=No 2515 ==> Heart Disease Status=No 2008    <conf:(0.8)> lift:(1) lev:(-0) [-4] conv:(0.99)
+46. Diabetes=No High Blood Pressure=Yes 2528 ==> Heart Disease Status=No 2017    <conf:(0.8)> lift:(1) lev:(-0) [-5] conv:(0.99)
+47. Low HDL Cholesterol=No 4975 ==> Heart Disease Status=No 3968    <conf:(0.8)> lift:(1) lev:(-0) [-12] conv:(0.99)
+48. Family Heart Disease=No 5004 ==> Heart Disease Status=No 3991    <conf:(0.8)> lift:(1) lev:(-0) [-12] conv:(0.99)
+49. Smoking=Yes Family Heart Disease=Yes 2553 ==> Heart Disease Status=No 2034    <conf:(0.8)> lift:(1) lev:(-0) [-8] conv:(0.98)
+50. High LDL Cholesterol=Yes 4938 ==> Heart Disease Status=No 3934    <conf:(0.8)> lift:(1) lev:(-0) [-16] conv:(0.98)
+

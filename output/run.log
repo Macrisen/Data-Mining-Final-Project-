@@ -1,0 +1,160 @@
+Dec 01, 2026 3:39:19 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:19 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeSystemARPACK
+Dec 01, 2026 3:39:19 PM com.github.fommil.jni.JniNamer arch
+WARNING: unrecognised architecture: aarch64
+Dec 01, 2026 3:39:19 PM com.github.fommil.netlib.ARPACK <clinit>
+WARNING: Failed to load implementation from: com.github.fommil.netlib.NativeRefARPACK
+Loaded: /Users/macrisen/Downloads/Project_datamining/heart_disease.csv (10000 rows, 21 attributes)
+Removed missing labels: 0; exact duplicates: 0
+
+Raw input
+Rows: 10000; attributes: 21
+Age: numeric, missing=29, distinct=63, min=18.0000, max=80.0000, mean=49.2963
+Gender: nominal, missing=19, distinct=2
+Blood Pressure: numeric, missing=19, distinct=61, min=120.0000, max=180.0000, mean=149.7577
+Cholesterol Level: numeric, missing=30, distinct=151, min=150.0000, max=300.0000, mean=225.4256
+Exercise Habits: nominal, missing=25, distinct=3
+Smoking: nominal, missing=25, distinct=2
+Family Heart Disease: nominal, missing=21, distinct=2
+Diabetes: nominal, missing=30, distinct=2
+BMI: numeric, missing=22, distinct=9978, min=18.0028, max=39.9970, mean=29.0773
+High Blood Pressure: nominal, missing=26, distinct=2
+Low HDL Cholesterol: nominal, missing=25, distinct=2
+High LDL Cholesterol: nominal, missing=26, distinct=2
+Alcohol Consumption: nominal, missing=32, distinct=4
+Stress Level: nominal, missing=22, distinct=3
+Sleep Hours: numeric, missing=25, distinct=9975, min=4.0006, max=10.0000, mean=6.9913
+Sugar Consumption: nominal, missing=30, distinct=3
+Triglyceride Level: numeric, missing=26, distinct=301, min=100.0000, max=400.0000, mean=250.7344
+Fasting Blood Sugar: numeric, missing=22, distinct=81, min=80.0000, max=160.0000, mean=120.1422
+CRP Level: numeric, missing=26, distinct=9974, min=0.0036, max=14.9971, mean=7.4722
+Homocysteine Level: numeric, missing=20, distinct=9980, min=5.0002, max=19.9990, mean=12.4563
+Heart Disease Status: nominal, missing=0, distinct=2
+Target: Heart Disease Status
+No: 8000
+Yes: 2000
+
+After deterministic row cleaning; missing predictors fitted in each fold
+Rows: 10000; attributes: 21
+Age: numeric, missing=29, distinct=63, min=18.0000, max=80.0000, mean=49.2963
+Gender: nominal, missing=19, distinct=2
+Blood Pressure: numeric, missing=19, distinct=61, min=120.0000, max=180.0000, mean=149.7577
+Cholesterol Level: numeric, missing=30, distinct=151, min=150.0000, max=300.0000, mean=225.4256
+Exercise Habits: nominal, missing=25, distinct=3
+Smoking: nominal, missing=25, distinct=2
+Family Heart Disease: nominal, missing=21, distinct=2
+Diabetes: nominal, missing=30, distinct=2
+BMI: numeric, missing=22, distinct=9978, min=18.0028, max=39.9970, mean=29.0773
+High Blood Pressure: nominal, missing=26, distinct=2
+Low HDL Cholesterol: nominal, missing=25, distinct=2
+High LDL Cholesterol: nominal, missing=26, distinct=2
+Alcohol Consumption: nominal, missing=32, distinct=4
+Stress Level: nominal, missing=22, distinct=3
+Sleep Hours: numeric, missing=25, distinct=9975, min=4.0006, max=10.0000, mean=6.9913
+Sugar Consumption: nominal, missing=30, distinct=3
+Triglyceride Level: numeric, missing=26, distinct=301, min=100.0000, max=400.0000, mean=250.7344
+Fasting Blood Sugar: numeric, missing=22, distinct=81, min=80.0000, max=160.0000, mean=120.1422
+CRP Level: numeric, missing=26, distinct=9974, min=0.0036, max=14.9971, mean=7.4722
+Homocysteine Level: numeric, missing=20, distinct=9980, min=5.0002, max=19.9990, mean=12.4563
+Heart Disease Status: nominal, missing=0, distinct=2
+Target: Heart Disease Status
+No: 8000
+Yes: 2000
+Saved ARFF: /Users/macrisen/Downloads/Project_datamining/output/training.arff
+Loaded: /Users/macrisen/Downloads/Project_datamining/output/training.arff (10000 rows, 21 attributes)
+
+NAIVEBAYES: stratified 10-fold CV (seed=1)
+Method: NAIVEBAYES
+Stratified 10-fold CV; seed=1.
+All learned preprocessing and balancing are fitted on training folds only.
+
+Evaluation
+
+Correctly Classified Instances        8000               80      %
+Incorrectly Classified Instances      2000               20      %
+Kappa statistic                          0     
+Mean absolute error                      0.3203
+Root mean squared error                  0.4008
+Relative absolute error                100.0693 %
+Root relative squared error            100.2041 %
+Total Number of Instances            10000     
+Confusion matrix
+
+    a    b   <-- classified as
+ 8000    0 |    a = No
+ 2000    0 |    b = Yes
+Per-class metrics
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    1.000    0.800      1.000    0.889      ?        0.493     0.799     No
+                 0.000    0.000    ?          0.000    ?          ?        0.493     0.195     Yes
+Weighted Avg.    0.800    0.800    ?          0.800    ?          ?        0.493     0.678     
+Balanced accuracy: 0.500000; macro F1 (zero for zero denominator): 0.444444
+Weka '?' / CSV NaN means an undefined metric (e.g. no predicted positives).
+Build time: 176.840 ms; prediction time: 29.919 ms
+Final model build on all training rows: 7.948 ms
+
+RANDOMFOREST: stratified 10-fold CV (seed=1)
+Method: RANDOMFOREST
+Stratified 10-fold CV; seed=1.
+All learned preprocessing and balancing are fitted on training folds only.
+
+Evaluation
+
+Correctly Classified Instances        8000               80      %
+Incorrectly Classified Instances      2000               20      %
+Kappa statistic                          0     
+Mean absolute error                      0.3277
+Root mean squared error                  0.4041
+Relative absolute error                102.398  %
+Root relative squared error            101.0184 %
+Total Number of Instances            10000     
+Confusion matrix
+
+    a    b   <-- classified as
+ 8000    0 |    a = No
+ 2000    0 |    b = Yes
+Per-class metrics
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 1.000    1.000    0.800      1.000    0.889      ?        0.505     0.798     No
+                 0.000    0.000    ?          0.000    ?          ?        0.505     0.204     Yes
+Weighted Avg.    0.800    0.800    ?          0.800    ?          ?        0.505     0.680     
+Balanced accuracy: 0.500000; macro F1 (zero for zero denominator): 0.444444
+Weka '?' / CSV NaN means an undefined metric (e.g. no predicted positives).
+Build time: 13369.891 ms; prediction time: 295.126 ms
+Final model build on all training rows: 1476.789 ms
+
+RANDOMFOREST_SELECTED_BALANCED: stratified 10-fold CV (seed=1)
+Method: RANDOMFOREST_SELECTED_BALANCED
+Stratified 10-fold CV; seed=1.
+All learned preprocessing and balancing are fitted on training folds only.
+
+Evaluation
+
+Correctly Classified Instances        6212               62.12   %
+Incorrectly Classified Instances      3788               37.88   %
+Kappa statistic                          0.0032
+Mean absolute error                      0.435 
+Root mean squared error                  0.5109
+Relative absolute error                135.9117 %
+Root relative squared error            127.7185 %
+Total Number of Instances            10000     
+Confusion matrix
+
+    a    b   <-- classified as
+ 5606 2394 |    a = No
+ 1394  606 |    b = Yes
+Per-class metrics
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.701    0.697    0.801      0.701    0.747      0.003    0.504     0.802     No
+                 0.303    0.299    0.202      0.303    0.242      0.003    0.504     0.202     Yes
+Weighted Avg.    0.621    0.617    0.681      0.621    0.646      0.003    0.504     0.682     
+Balanced accuracy: 0.501875; macro F1 (zero for zero denominator): 0.494933
+Weka '?' / CSV NaN means an undefined metric (e.g. no predicted positives).
+Build time: 4080.912 ms; prediction time: 311.157 ms
+Final model build on all training rows: 445.349 ms
+Results and reusable models saved in /Users/macrisen/Downloads/Project_datamining/output

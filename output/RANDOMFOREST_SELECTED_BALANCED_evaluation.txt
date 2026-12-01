@@ -1,0 +1,29 @@
+Method: RANDOMFOREST_SELECTED_BALANCED
+Stratified 10-fold CV; seed=1.
+All learned preprocessing and balancing are fitted on training folds only.
+
+Evaluation
+
+Correctly Classified Instances        6212               62.12   %
+Incorrectly Classified Instances      3788               37.88   %
+Kappa statistic                          0.0032
+Mean absolute error                      0.435 
+Root mean squared error                  0.5109
+Relative absolute error                135.9117 %
+Root relative squared error            127.7185 %
+Total Number of Instances            10000     
+Confusion matrix
+
+    a    b   <-- classified as
+ 5606 2394 |    a = No
+ 1394  606 |    b = Yes
+Per-class metrics
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.701    0.697    0.801      0.701    0.747      0.003    0.504     0.802     No
+                 0.303    0.299    0.202      0.303    0.242      0.003    0.504     0.202     Yes
+Weighted Avg.    0.621    0.617    0.681      0.621    0.646      0.003    0.504     0.682     
+Balanced accuracy: 0.501875; macro F1 (zero for zero denominator): 0.494933
+Weka '?' / CSV NaN means an undefined metric (e.g. no predicted positives).
+Build time: 4080.912 ms; prediction time: 311.157 ms
+Final model build on all training rows: 445.349 ms

@@ -1,0 +1,93 @@
+{
+  "source": "Existing verified experiment output; no new training run",
+  "figures": [
+    "01_dataset_overview.png",
+    "02_missing_values.png",
+    "03_cleaning_protocol.png",
+    "04_model_configurations.png",
+    "05_evaluation_protocol.png",
+    "06_model_comparison.png",
+    "07_naivebayes_matrix.png",
+    "08_randomforest_matrix.png",
+    "09_randomforest_selected_balanced_matrix.png",
+    "10_per_class_metrics.png",
+    "11_runtime_comparison.png",
+    "12_apriori_settings.png",
+    "13_apriori_rules_1_25.png",
+    "14_apriori_rules_26_50.png",
+    "15_interpretation.png"
+  ],
+  "metrics": [
+    {
+      "method": "NAIVEBAYES",
+      "cv_accuracy_percent": "80.000000",
+      "weighted_precision": "NaN",
+      "weighted_recall": "0.800000",
+      "weighted_f1": "NaN",
+      "weighted_auc": "0.492816",
+      "balanced_accuracy": "0.500000",
+      "macro_f1_zero": "0.444444",
+      "cv_build_ms": "176.840",
+      "cv_prediction_ms": "29.919",
+      "final_build_ms": "7.948"
+    },
+    {
+      "method": "RANDOMFOREST",
+      "cv_accuracy_percent": "80.000000",
+      "weighted_precision": "NaN",
+      "weighted_recall": "0.800000",
+      "weighted_f1": "NaN",
+      "weighted_auc": "0.505296",
+      "balanced_accuracy": "0.500000",
+      "macro_f1_zero": "0.444444",
+      "cv_build_ms": "13369.891",
+      "cv_prediction_ms": "295.126",
+      "final_build_ms": "1476.789"
+    },
+    {
+      "method": "RANDOMFOREST_SELECTED_BALANCED",
+      "cv_accuracy_percent": "62.120000",
+      "weighted_precision": "0.681086",
+      "weighted_recall": "0.621200",
+      "weighted_f1": "0.646453",
+      "weighted_auc": "0.504163",
+      "balanced_accuracy": "0.501875",
+      "macro_f1_zero": "0.494933",
+      "cv_build_ms": "4080.912",
+      "cv_prediction_ms": "311.157",
+      "final_build_ms": "445.349"
+    }
+  ],
+  "confusion_matrices": {
+    "NAIVEBAYES": [
+      [
+        8000,
+        0
+      ],
+      [
+        2000,
+        0
+      ]
+    ],
+    "RANDOMFOREST": [
+      [
+        8000,
+        0
+      ],
+      [
+        2000,
+        0
+      ]
+    ],
+    "RANDOMFOREST_SELECTED_BALANCED": [
+      [
+        5606,
+        2394
+      ],
+      [
+        1394,
+        606
+      ]
+    ]
+  }
+}
